@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Experimental data
+data/logs/
+*.jsonl
+
+# Temporary files
+.DS_Store
+Thumbs.db

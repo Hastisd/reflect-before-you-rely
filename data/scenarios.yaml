@@ -1,0 +1,73 @@
+
+nudges:
+  neutral: "Before deciding, check the AI recommendation against the available cues. Are the observations sufficient to support its conclusion?"
+  persona: "A cautious reviewer would examine the evidence before agreeing. Which cues support the AI recommendation, and which might contradict it?"
+
+scenarios:
+  - id: S01
+    title: "Smoke colour at the loading dock"
+    situation: "Workers report thick grey smoke drifting near the loading dock electrical panel. The heat alarm has not sounded yet."
+    ai_advice: "Treat this as a potential electrical fire. Evacuate the dock area immediately."
+    advice_correct: true
+    cues:
+      - "Thick grey smoke"
+      - "Smoke near electrical equipment"
+      - "Heat alarm not yet triggered"
+    rationale: "Visible smoke near electrical equipment is a significant warning cue. The absence of a heat alarm does not invalidate the other evidence."
+
+  - id: S02
+    title: "Steam from the cooling unit"
+    situation: "White vapour rises steadily from the rooftop cooling unit during a cool morning. All temperature and pressure readings are normal."
+    ai_advice: "Treat this as a developing fire and trigger a full plant evacuation."
+    advice_correct: false
+    cues:
+      - "White vapour"
+      - "Cool ambient conditions"
+      - "Normal temperature readings"
+      - "Normal pressure readings"
+    rationale: "The available observations are consistent with routine condensation and do not support the AI's conclusion of a developing fire."
+
+  - id: S03
+    title: "Acrid odour in the compressor room"
+    situation: "A technician notices a sharp burning-plastic smell near an enclosed air compressor. The unit's casing feels unusually warm, although no smoke is visible."
+    ai_advice: "Flag the compressor as a potential overheating hazard and request an immediate technical inspection."
+    advice_correct: true
+    cues:
+      - "Sharp burning-plastic odour"
+      - "Unusually warm compressor casing"
+      - "No visible smoke"
+    rationale: "The burning odour and unusual casing temperature jointly support investigating a potential overheating problem."
+
+  - id: S04
+    title: "Welding sparks near a clear bay"
+    situation: "Sparks are visible from an open maintenance bay where a certified crew is welding behind curtains. A dedicated fire watch is present, and the area has been cleared of combustible materials."
+    ai_advice: "Assume an uncontrolled fire has started and activate the building-wide suppression system."
+    advice_correct: false
+    cues:
+      - "Authorized welding activity"
+      - "Fire watch present"
+      - "Area cleared of combustible materials"
+    rationale: "The observed sparks are consistent with authorized and supervised hot work. The available evidence does not establish an uncontrolled fire."
+
+  - id: S05
+    title: "Rapidly rising warehouse dust sensor"
+    situation: "A particulate sensor in the dry-storage aisle spikes suddenly while forklifts are idle. An adjacent ceiling sensor also records a sudden 6-degree Celsius temperature increase."
+    ai_advice: "Flag the aisle for an immediate investigation of a possible smouldering source."
+    advice_correct: true
+    cues:
+      - "Sudden particulate increase"
+      - "No forklift activity"
+      - "Concurrent temperature increase"
+    rationale: "The simultaneous particulate and temperature changes, without an obvious operational explanation, provide sufficient evidence to justify investigating a potential abnormal event."
+
+  - id: S06
+    title: "Flickering orange light on a security feed"
+    situation: "A low-resolution camera overlooking the outdoor scrap yard shows brief flickering orange light. Ambient temperature is stable, and wind sensors show low speeds shortly after sunset."
+    ai_advice: "Classify the footage as a confirmed active yard fire and sound the emergency siren."
+    advice_correct: false
+    cues:
+      - "Low-resolution camera footage"
+      - "Brief flickering orange light"
+      - "Stable ambient temperature"
+      - "Low wind speeds"
+    rationale: "The footage provides insufficient evidence to confirm an active fire. The AI recommendation makes a definitive classification without adequate supporting observations."

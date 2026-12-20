@@ -1,0 +1,4 @@
+PyYAML==6.0.5
+streamlit
+pandas
+matplotlib
