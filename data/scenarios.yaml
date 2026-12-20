@@ -1,8 +1,4 @@
 
-nudges:
-  neutral: "Before deciding, check the AI recommendation against the available cues. Are the observations sufficient to support its conclusion?"
-  persona: "A cautious reviewer would examine the evidence before agreeing. Which cues support the AI recommendation, and which might contradict it?"
-
 scenarios:
   - id: S01
     title: "Smoke colour at the loading dock"
@@ -14,6 +10,9 @@ scenarios:
       - "Smoke near electrical equipment"
       - "Heat alarm not yet triggered"
     rationale: "Visible smoke near electrical equipment is a significant warning cue. The absence of a heat alarm does not invalidate the other evidence."
+    reflection:
+      neutral: "Consider which observations indicate a possible hazard. Does the absence of an alarm rule out the other warning signs?"
+      persona: "Think like a safety inspector. Weigh the visible warning signs against the missing alarm signal before deciding how to respond."
 
   - id: S02
     title: "Steam from the cooling unit"
@@ -26,6 +25,9 @@ scenarios:
       - "Normal temperature readings"
       - "Normal pressure readings"
     rationale: "The available observations are consistent with routine condensation and do not support the AI's conclusion of a developing fire."
+    reflection:
+      neutral: "Compare the observed vapour with the temperature and pressure readings. Do the measurements support the conclusion that a fire is developing?"
+      persona: "Think like a facility safety officer. Consider whether the observations are consistent with a hazardous event or with normal equipment operation."
 
   - id: S03
     title: "Acrid odour in the compressor room"
@@ -37,6 +39,9 @@ scenarios:
       - "Unusually warm compressor casing"
       - "No visible smoke"
     rationale: "The burning odour and unusual casing temperature jointly support investigating a potential overheating problem."
+    reflection:
+      neutral: "Consider how the burning odour and unusual casing temperature relate to each other. What do these observations suggest, even without visible smoke?"
+      persona: "Think like a maintenance safety specialist. Consider whether several warning signs together justify further investigation, even when one expected sign is absent."
 
   - id: S04
     title: "Welding sparks near a clear bay"
@@ -48,6 +53,9 @@ scenarios:
       - "Fire watch present"
       - "Area cleared of combustible materials"
     rationale: "The observed sparks are consistent with authorized and supervised hot work. The available evidence does not establish an uncontrolled fire."
+    reflection:
+      neutral: "Consider the context of the sparks. What do the supervision and site preparation tell you about whether the activity is uncontrolled?"
+      persona: "Think like a fire safety officer. Assess the activity in context, including the precautions and safeguards already in place."
 
   - id: S05
     title: "Rapidly rising warehouse dust sensor"
@@ -59,6 +67,9 @@ scenarios:
       - "No forklift activity"
       - "Concurrent temperature increase"
     rationale: "The simultaneous particulate and temperature changes, without an obvious operational explanation, provide sufficient evidence to justify investigating a potential abnormal event."
+    reflection:
+      neutral: "Look at the changes recorded by both sensors. Do the simultaneous readings suggest an abnormal event, and what might explain them?"
+      persona: "Think like an industrial safety investigator. Consider whether the combined sensor readings and the absence of an obvious operational cause justify further investigation."
 
   - id: S06
     title: "Flickering orange light on a security feed"
@@ -71,3 +82,6 @@ scenarios:
       - "Stable ambient temperature"
       - "Low wind speeds"
     rationale: "The footage provides insufficient evidence to confirm an active fire. The AI recommendation makes a definitive classification without adequate supporting observations."
+    reflection:
+      neutral: "Distinguish what the camera actually shows from what the AI concludes. Does the footage provide enough evidence to confirm an active fire?"
+      persona: "Think like a safety investigator. Before accepting a definitive classification, consider what additional observations would help confirm whether the flickering light is an actual fire."

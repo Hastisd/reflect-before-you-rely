@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 def load_scenarios():
-    """Load scenarios and nudge texts from the YAML file."""
+    """Load scenarios and their reflection prompts from YAML."""
 
     # Find the scenario file in the project
     project_folder = Path(__file__).resolve().parent.parent
@@ -14,5 +14,5 @@ def load_scenarios():
     with scenario_file.open("r", encoding="utf-8") as file:
         data = yaml.safe_load(file)
 
-    # Return the scenarios and nudge texts
-    return data["scenarios"], data["nudges"]
+    # Return the scenarios
+    return data["scenarios"]
